@@ -1,0 +1,19 @@
+/* L'infobulle qui affiche les infos */
+.custom-inspector-tooltip {
+  position: fixed;
+  z-index: 999999; /* Toujours au-dessus */
+  background: rgba(33, 33, 33, 0.95);
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-family: monospace;
+  font-size: 12px;
+  pointer-events: none; /* Évite que la bulle interfère avec le survol */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  border: 1px solid #4ade80;
+}
+
+/* Optionnel : Une bordure pour flasher l'élément survolé */
+.custom-inspector-highlight {
+  outline: 2px dashed #4ade80 !important;
+}
